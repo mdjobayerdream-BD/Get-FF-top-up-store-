@@ -1,0 +1,8 @@
+{
+  "name": "Jio TopUp Store",
+  "description": "Premium Free Fire Diamond TopUp Store with Instant Delivery and AI Assistant for Bangladeshi gamers.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
